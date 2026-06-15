@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="produtos.css">
+    <link rel="icon" href="../Imagens/sdt.png" type="image/png">
+    <title>Sabor da Terra - Nossos produtos🍃</title>
+</head>
+<body>
+
+    <!-- Responsividade -->
+     <picture>
+        <source media="(max-width: 600px)" srcset="queijocmmobile.png">
+        <source media="(max-width: 1024px)" srcset="queijocmtablet.png">
+        <img src="queijocm.png" alt="">
+    </picture>
+
+
+    <header>
+        <img src="../Imagens/produtos.png" width="75px">
+    </header>
+
+    <div class="inicio"><button onclick="location.href='inicial.html'">Página inicial</button></div>
+
+    <nav class="filtros">
+        <button class="btn active" onclick="filtrar('todos')">Todos</button>
+        <button class="btn" onclick="filtrar('frutas')">Frutas</button>
+        <button class="btn" onclick="filtrar('hortalicas')">Hortaliças</button>
+        <button class="btn" onclick="filtrar('queijos')">Queijos</button>
+        <button class="btn" onclick="filtrar('padaria')">Padaria</button>
+    </nav>
+
+    <main>
+        <section class="produtos container-itens">
+            <div class="info item queijos">
+                <img src="../Imagens/queijocm.png" width="250">
+                <p>
+                    Queijo Camembert - 800g<br><br>
+                    Queijo camembert de sabor suave e cremoso, com casca branca aveludada e interior delicadamente macio.<br><br>
+                    <h3>R$ 30,90</h3>
+                </p>
+                <button onclick="adicionarCarrinho('../Imagens/queijocm.png','Queijo Camembert',30.90)">
+                Adicionar ao carrinho
+                </button>
+            </div>
+
+            <div class="info item queijos">
+                <img src="../Imagens/queijoc.png" width="250">
+                <p>
+                    Queijo Coalho - 4 unidades (50g cada)<br><br>
+                    Queijo coalho grelhado com textura macia por dentro e dourado irresistível por fora.<br><br>
+                    <h3>R$ 10,50</h3>
+                </p>
+                <button onclick="adicionarCarrinho('../Imagens/queijoc.png','Queijo Coalho',10.50)">
+                    Adicionar ao carrinho
+                </button>
+            </div>
+
+            <div class="info item padaria">
+                <img src="../Imagens/bolo-limao.jpg" width="250">
+                <p>
+                    Bolo de Limão - 800g<br><br>
+                    Bolo fofo de limão preparado com frutas selecionadas e cobertura suave.<br><br>
+                    <h3>R$20,00</h3>
+                </p>
+                <button onclick="adicionarCarrinho('../Imagens/bolo-limao.jpg','Bolo de Limão',30.90)">
+                    Adicionar ao carrinho
+                </button>
+            </div>
+
+            <div class="info item padaria">
+                <img src="../Imagens/pao.jpg" width="250">
+                <p>
+                    Pão - 800g<br><br>
+                    Pão caseiro macio e levemente crocante por fora.<br><br>
+                    <h3>R$ 4,00</h3>
+                </p>
+                <button onclick="adicionarCarrinho('../Imagens/pao.jpg','Pão',4.00)">
+                    Adicionar ao carrinho
+                </button>
+            </div>
+
+            <div class="info item frutas">
+                <img src="../Imagens/maca.jpg" width="250">
+                <p>
+                    Maçã - (por unidade)<br><br>
+                    Maçã fresca, vermelha e brilhante, com sabor doce e refrescante. É uma fruta nutritiva, rica em fibras e ideal para lanches, sucos, saladas de frutas e sobremesas.<br><br>
+                    <h3>R$ 5,00</h3>
+                </p>
+                <button onclick="adicionarCarrinho('../Imagens/maca.jpg','Maçã',5.00)">
+                    Adicionar ao carrinho
+                </button>
+            </div>
+
+            <div class="info item frutas">
+                <img src="../Imagens/uvas.jpg" width="250">
+                <p>
+                    Uva - 200g<br><br>
+                    Uvas frescas em cacho, suculentas e saborosas, ideais para consumo natural, sucos, sobremesas e saladas de frutas. São frutas leves, refrescantes e nutritivas.<br><br>
+                    <h3>R$ 5,00</h3>
+                </p>
+                <button onclick="adicionarCarrinho('../Imagens/uvas.jpg','Uvas',5.00)">
+                    Adicionar ao carrinho
+                </button>
+            </div>
+
+            <div class="info item frutas">
+                <img src="../Imagens/pessego.jpg" width="250">
+                <p>
+                    Pêssego - (por unidade)<br><br>
+                    Pêssego fresco, com casca aveludada em tons de laranja e vermelho, sabor doce e suculento. É uma fruta nutritiva, refrescante e ideal para consumo natural, sucos, geleias e sobremesas.<br><br>
+                    <h3>R$ 6,00</h3>
+                </p>
+                <button onclick="adicionarCarrinho('../Imagens/pessego.jpg','Pêssego',6.00)">
+                    Adicionar ao carrinho
+                </button>
+            </div>
+
+            <div class="info item hortalicas">
+                <img src="../Imagens/alface.jpg" width="250">
+                <p>
+                    Alface - (preço por folha)<br><br>
+                    Alface fresca, com folhas verdes e crocantes, ideal para saladas, sanduíches e pratos saudáveis. Rica em água, leve e refrescante..<br><br>
+                    <h3>R$ 2,00</h3>
+                </p>
+                <button onclick="adicionarCarrinho('../Imagens/alface.jpg','Alface',2.00)">
+                    Adicionar ao carrinho
+                </button>
+            </div>
+
+            <div class="info item hortalicas">
+                <img src="../Imagens/repolho.jpg" width="250">
+                <p>
+                    Repolho - 500g<br><br>
+                    Brócolis fresco, de cor verde vibrante, rico em nutrientes e ideal para uma alimentação saudável. Pode ser usado em saladas, refogados, sopas e acompanhamentos.<br><br>
+                    <h3>R$ 10,00</h3>
+                </p>
+                <button onclick="adicionarCarrinho('../Imagens/bolo-fuba.jpg','Repolho',10.00)">
+                    Adicionar ao carrinho
+                </button>
+            </div>
+
+            <div class="info item hortalicas">
+                <img src="../Imagens/brocolis.jpg" width="250">
+                <p>
+                    Brócolis - 100g<br><br>
+                    Brócolis fresco, de cor verde vibrante, rico em nutrientes e ideal para uma alimentação saudável. Pode ser usado em saladas, refogados, sopas e acompanhamentos.<br><br>
+                    <h3>R$ 10,00</h3>
+                </p>
+                <button onclick="adicionarCarrinho('../Imagens/brocolis.jpg','Brócolis',10.00)">
+                    Adicionar ao carrinho
+                </button>
+            </div>
+        </section>
+
+    <div class="carrinho">
+        <a href="carrinho.html">
+            <img src="../Imagens/carrinho.png" width="80">
+        </a>
+    </div>
+    </main>
+
+
+    <footer class="footer">
+      <p>Site desenvolvido por<a href="#"> Vertex Systems</a></p>
+      <p>Voltar para o <a href="inicial.html">Início</a></p>
+      <a href="https://wa.me/5534991594165" target="_blank">📱Fale conosco no WhatsApp! </a>
+           <p>&copy; 2026 - Todos os direitos reservados</p>
+  </footer>
+
+    <script src="produtos.js"></script>
+</body>
+</html>

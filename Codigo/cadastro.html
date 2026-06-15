@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="cadastro.css">
+    <link rel="icon" href="../Imagens/sdt.png" type="image/png">
+    <title>Sabor da Terra - Crie sua conta🍃</title>
+</head>
+<body>
+
+    <div class="inicio" id="topo"><button onclick="location.href='inicial.html'">Página inicial</button></div>
+    <form id="formulario" onsubmit="cadastrar(event)">
+    <div class="container">
+        <h2>Cadastre-se</h2>
+        <h3>Dados pessoais</h3>
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" placeholder="Digite seu Nome completo" required>
+        <label for="user">Usuário:</label>
+        <input type="text" id="usuario" required>
+        <label for="nascimento">Senha:</label>
+        <input type="password" id="senha" required>
+        
+        <h4>Endereço</h4>
+        <hr>
+        <label for="Rua">Rua</label>
+        <input type="text" placeholder="Rua" oninput="this.value = this.value.replace(/[^a-zA-Z\s]/g, '')" title="Digite apenas letras">
+        
+        <div class="numero-casa">
+            <label for="Número">Número</label>
+            <input type="number" placeholder="Número" required>
+        </div>
+        
+        <label for="Complemento">Complemento</label>
+        <input type="text" placeholder="Informações adicionais como bloco, apartamento..." required>
+        
+        <label for="Bairro">Bairro</label>
+                <select name="Bairro" id="Bairro" required>
+                    <option value="nenhum">Nenhum</option>
+                    <option value="Martins"> Martins</option>
+                    <option value="Tubalina">Tubalina</option>
+                    <option value="Osvaldo Rezende">Osvaldo Rezende</option>
+                    <option value="Luizote de Freitas">Luizote de Freitas</option>
+                    <option value="Planalto">Planalto</option>
+                    <option value="Mansour">Mansour</option>
+                    <option value="Jardim Patrícia">Jardim Patrícia</option>
+                    <option value=" Santa Mônica"> Santa Mônica</option>
+                    <option value="Umuarama">Umuarama</option>
+                    <option value=" Tibery"> Tibery</option>
+                    <option value="Granja Marileusa">Granja Marileusa</option>
+                    <option value="Presidente Roosevelt">Presidente Roosevelt</option>
+                    <option value="Marta Helena"> Marta Helena</option>
+                    <option value="Jardim Brasília">Jardim Patrícia</option>
+                    <option value="Pacaembu">Pacaembu</option>
+                    <option value="Pacaembu">Jardim Brasília</option>
+                    <option value="Pacaembu">Shopping Park</option>
+                </select>
+                
+        <label for="Cidade" required>Cidade</label>
+        <input type="text" placeholder="Cidade" required>
+        
+        <label for="Estado">Estado</label>
+        <input type="text" placeholder="Estado" required>
+
+        <div class="botao">
+            <button type="submit">Cadastrar</button>
+        </div>
+</div>
+</form>
+<div class="cadastro"><button onclick="location.href='#topo'">Voltar ao topo</button></div>
+<script src="cadastro.js"></script>
+</body>
+</html>

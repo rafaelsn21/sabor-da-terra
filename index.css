@@ -1,0 +1,250 @@
+/*Página inicial*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  background-color: #ffffff;
+  color: #333;
+}
+
+header h2 {
+  font-size: 40px;
+  margin-left: 10px;
+  color: #ffffff;
+}
+
+span {
+  font-size: 70px;
+  justify-content: center;
+  background-color: #c7c7c7;
+  border: none;
+  border-radius: 15vh;
+  padding: 10px;
+  transition: transform 0.4s ease;
+}
+
+span:hover {
+  transform: scale(1.1);
+}
+
+.icons {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  margin-top: 5vh;
+}
+
+.icon1 {
+  background-color: #fff;
+}
+
+.topo {
+  width: 100%;
+  background: linear-gradient(#f85656, #f85656);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.topo {
+  display: flex;
+  justify-content: center;
+}
+
+.principal p {
+    background-color: #f8efe0;
+    border: none;
+    border-radius: 15px;
+    padding: 10px;
+    text-align: justify;
+}
+
+.principal h1 {
+    text-align: center;
+}
+
+.principal1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.principal1 p {
+  color: #ffffff;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: white;
+  letter-spacing: 1px;
+}
+
+.carrinho {
+  padding: 10px;
+  cursor: pointer;
+  transition: transform 0.3s;
+  position: fixed;
+  border: solid 4px #fff;
+  border-radius: 60px;
+  background-color: #f8c756;
+  bottom: 0;
+  left: 20px;
+}
+
+.carrinho:hover {
+  transform: scale(1.1);
+}
+
+nav {
+  background: #f85656;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 21px;
+}
+
+nav button{
+  color: white;
+  font-weight: 500;
+  font-size: 18px;
+  position: relative;
+  transition: 0.3s;
+}
+
+#contato {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+#quemSomos {
+  margin-left: 25%;
+  margin-top: 5%;
+  width: 50%;
+  padding: 50px;
+}
+
+#quemSomos p {
+  padding: 80px;
+  background-image: url('../Imagens/sabdt.png');
+  background-repeat: no-repeat;
+  background-size: 100%;
+  color: #000000;
+}
+
+#contato h2 {
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #000;
+}
+
+.contato-info {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.contato-item {
+  background-color:#ffffff;
+  color: #000000;
+  padding: 30px;
+  width: 280px;
+  border: 5px solid #f85656;
+  border-radius: 25px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.contato-item:hover {
+  transform: translateY(-8px);
+}
+
+.contato-item span {
+  font-size: 40px;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.contato-item a,
+.contato-item p {
+  text-decoration: none;
+  color: #000000;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.contato-item:hover {
+  background-color: #f85656;
+}
+
+
+.footer {
+  background-color: #f85656;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+  margin-top: 50px;
+}
+
+.footer p {
+  margin: 10px 0;
+  color: #000;
+}
+
+.footer a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.footer a:hover {
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .topo {
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+  }
+  .pesquisa {
+    width: 100%;
+  }
+  .menu {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .contato-info {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+nav button {
+    color: #fff;
+    background-color: #f85656;
+    border: none;
+    border-radius: 15vh;
+    padding: 20px;
+}
+
+nav button:hover {
+    cursor: pointer;
+    background-color: #ffffff;
+    color: #000000;
+    box-shadow: 0 0 0;
+}
+
+small {
+  margin-top: 2vh;
+  color: #ffffff;
+  font-size: 15px;
+}
